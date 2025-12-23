@@ -1,0 +1,2406 @@
+<<<<<<< HEAD
+{
+  "Version": 1,
+  "Hash": "++4ttE701fOHFNsv7XOdkEPwAcJGD7LJgs61eZNwdCU=",
+  "Source": "webapiProject",
+  "BasePath": "_content/webapiProject",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [
+    {
+      "Name": "webapiProject\\wwwroot",
+      "Source": "webapiProject",
+      "ContentRoot": "Z:\\יד תשפו\\סטרו יהודית\\dotnet\\webapi-hw\\webapiProject\\wwwroot\\",
+      "BasePath": "_content/webapiProject",
+      "Pattern": "**"
+    }
+  ],
+  "Assets": [
+    {
+      "Identity": "Z:\\יד תשפו\\סטרו יהודית\\dotnet\\webapi-hw\\webapiProject\\obj\\Debug\\net9.0\\compressed\\31hjkjhhf4-3166szjx1p.gz",
+      "SourceId": "webapiProject",
+      "SourceType": "Discovered",
+      "ContentRoot": "Z:\\יד תשפו\\סטרו יהודית\\dotnet\\webapi-hw\\webapiProject\\obj\\Debug\\net9.0\\compressed\\",
+      "BasePath": "_content/webapiProject",
+      "RelativePath": "login#[.{fingerprint=3166szjx1p}]?.html.gz",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Alternative",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "Z:\\יד תשפו\\סטרו יהודית\\dotnet\\webapi-hw\\webapiProject\\wwwroot\\login.html",
+      "AssetTraitName": "Content-Encoding",
+      "AssetTraitValue": "gzip",
+      "Fingerprint": "975rbom4ax",
+      "Integrity": "6wFhsOGY8OeroU3USK4pUWpmHB+wWWJSiZTghEf4m4Y=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "Z:\\יד תשפו\\סטרו יהודית\\dotnet\\webapi-hw\\webapiProject\\wwwroot\\login.html"
+    },
+    {
+      "Identity": "Z:\\יד תשפו\\סטרו יהודית\\dotnet\\webapi-hw\\webapiProject\\obj\\Debug\\net9.0\\compressed\\6g6fzkwa4e-zoxlk5se5i.gz",
+      "SourceId": "webapiProject",
+      "SourceType": "Discovered",
+      "ContentRoot": "Z:\\יד תשפו\\סטרו יהודית\\dotnet\\webapi-hw\\webapiProject\\obj\\Debug\\net9.0\\compressed\\",
+      "BasePath": "_content/webapiProject",
+      "RelativePath": "css/site#[.{fingerprint=zoxlk5se5i}]?.css.gz",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Alternative",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "Z:\\יד תשפו\\סטרו יהודית\\dotnet\\webapi-hw\\webapiProject\\wwwroot\\css\\site.css",
+      "AssetTraitName": "Content-Encoding",
+      "AssetTraitValue": "gzip",
+      "Fingerprint": "6iwh808co5",
+      "Integrity": "MrkGjfJbtiTQKCqzljej72Njbw6vWKiTb/Xs3LUMWco=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "Z:\\יד תשפו\\סטרו יהודית\\dotnet\\webapi-hw\\webapiProject\\wwwroot\\css\\site.css"
+    },
+    {
+      "Identity": "Z:\\יד תשפו\\סטרו יהודית\\dotnet\\webapi-hw\\webapiProject\\obj\\Debug\\net9.0\\compressed\\95my4a7huu-s8u6mlrlr0.gz",
+      "SourceId": "webapiProject",
+      "SourceType": "Discovered",
+      "ContentRoot": "Z:\\יד תשפו\\סטרו יהודית\\dotnet\\webapi-hw\\webapiProject\\obj\\Debug\\net9.0\\compressed\\",
+      "BasePath": "_content/webapiProject",
+      "RelativePath": "users#[.{fingerprint=s8u6mlrlr0}]?.html.gz",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Alternative",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "Z:\\יד תשפו\\סטרו יהודית\\dotnet\\webapi-hw\\webapiProject\\wwwroot\\users.html",
+      "AssetTraitName": "Content-Encoding",
+      "AssetTraitValue": "gzip",
+      "Fingerprint": "7yxdqpkdyh",
+      "Integrity": "H8t6wMfBG/MVdoxA202ife6hDmguqMnNm+wtHDC69wY=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "Z:\\יד תשפו\\סטרו יהודית\\dotnet\\webapi-hw\\webapiProject\\wwwroot\\users.html"
+    },
+    {
+      "Identity": "Z:\\יד תשפו\\סטרו יהודית\\dotnet\\webapi-hw\\webapiProject\\obj\\Debug\\net9.0\\compressed\\czw3g7jrs5-26drgkeebj.gz",
+      "SourceId": "webapiProject",
+      "SourceType": "Discovered",
+      "ContentRoot": "Z:\\יד תשפו\\סטרו יהודית\\dotnet\\webapi-hw\\webapiProject\\obj\\Debug\\net9.0\\compressed\\",
+      "BasePath": "_content/webapiProject",
+      "RelativePath": "js/site#[.{fingerprint=26drgkeebj}]?.js.gz",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Alternative",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "Z:\\יד תשפו\\סטרו יהודית\\dotnet\\webapi-hw\\webapiProject\\wwwroot\\js\\site.js",
+      "AssetTraitName": "Content-Encoding",
+      "AssetTraitValue": "gzip",
+      "Fingerprint": "pe0m4tgtkc",
+      "Integrity": "kQOt8iRBTksVCxkqn21KHN8xaQwYAutOoR5yo2HhgYY=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "Z:\\יד תשפו\\סטרו יהודית\\dotnet\\webapi-hw\\webapiProject\\wwwroot\\js\\site.js"
+    },
+    {
+      "Identity": "Z:\\יד תשפו\\סטרו יהודית\\dotnet\\webapi-hw\\webapiProject\\obj\\Debug\\net9.0\\compressed\\h9prtap6ba-n4k4g1oz7s.gz",
+      "SourceId": "webapiProject",
+      "SourceType": "Discovered",
+      "ContentRoot": "Z:\\יד תשפו\\סטרו יהודית\\dotnet\\webapi-hw\\webapiProject\\obj\\Debug\\net9.0\\compressed\\",
+      "BasePath": "_content/webapiProject",
+      "RelativePath": "js/login#[.{fingerprint=n4k4g1oz7s}]?.js.gz",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Alternative",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "Z:\\יד תשפו\\סטרו יהודית\\dotnet\\webapi-hw\\webapiProject\\wwwroot\\js\\login.js",
+      "AssetTraitName": "Content-Encoding",
+      "AssetTraitValue": "gzip",
+      "Fingerprint": "wz9spupz07",
+      "Integrity": "ZJ00LDl5tWmvJY+4+/EZ/Fyl3c8oY7jCHjVlBkbl4uM=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "Z:\\יד תשפו\\סטרו יהודית\\dotnet\\webapi-hw\\webapiProject\\wwwroot\\js\\login.js"
+    },
+    {
+      "Identity": "Z:\\יד תשפו\\סטרו יהודית\\dotnet\\webapi-hw\\webapiProject\\obj\\Debug\\net9.0\\compressed\\johvrdl4x5-jf41qa7n6y.gz",
+      "SourceId": "webapiProject",
+      "SourceType": "Discovered",
+      "ContentRoot": "Z:\\יד תשפו\\סטרו יהודית\\dotnet\\webapi-hw\\webapiProject\\obj\\Debug\\net9.0\\compressed\\",
+      "BasePath": "_content/webapiProject",
+      "RelativePath": "index#[.{fingerprint=jf41qa7n6y}]?.html.gz",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Alternative",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "Z:\\יד תשפו\\סטרו יהודית\\dotnet\\webapi-hw\\webapiProject\\wwwroot\\index.html",
+      "AssetTraitName": "Content-Encoding",
+      "AssetTraitValue": "gzip",
+      "Fingerprint": "1b8toevu5l",
+      "Integrity": "s7AX6jQCOIWZkqsaACPQxkiwBDQMDQR6wd9saw9q8TY=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "Z:\\יד תשפו\\סטרו יהודית\\dotnet\\webapi-hw\\webapiProject\\wwwroot\\index.html"
+    },
+    {
+      "Identity": "Z:\\יד תשפו\\סטרו יהודית\\dotnet\\webapi-hw\\webapiProject\\obj\\Debug\\net9.0\\compressed\\nsafkg7r4z-i4qng43zny.gz",
+      "SourceId": "webapiProject",
+      "SourceType": "Discovered",
+      "ContentRoot": "Z:\\יד תשפו\\סטרו יהודית\\dotnet\\webapi-hw\\webapiProject\\obj\\Debug\\net9.0\\compressed\\",
+      "BasePath": "_content/webapiProject",
+      "RelativePath": "js/users#[.{fingerprint=i4qng43zny}]?.js.gz",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Alternative",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "Z:\\יד תשפו\\סטרו יהודית\\dotnet\\webapi-hw\\webapiProject\\wwwroot\\js\\users.js",
+      "AssetTraitName": "Content-Encoding",
+      "AssetTraitValue": "gzip",
+      "Fingerprint": "y7j5ohudnn",
+      "Integrity": "jgyA3t+1s1Bnji2DDhA1KjHWZdKfs+mZXxr/X7zzbL4=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "Z:\\יד תשפו\\סטרו יהודית\\dotnet\\webapi-hw\\webapiProject\\wwwroot\\js\\users.js"
+    },
+    {
+      "Identity": "Z:\\יד תשפו\\סטרו יהודית\\dotnet\\webapi-hw\\webapiProject\\wwwroot\\css\\site.css",
+      "SourceId": "webapiProject",
+      "SourceType": "Discovered",
+      "ContentRoot": "Z:\\יד תשפו\\סטרו יהודית\\dotnet\\webapi-hw\\webapiProject\\wwwroot\\",
+      "BasePath": "_content/webapiProject",
+      "RelativePath": "css/site#[.{fingerprint}]?.css",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "zoxlk5se5i",
+      "Integrity": "06WPOIW5/mIO+16lWWyaJd8OL4taYJX8l7d24pTFPC4=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\css\\site.css"
+    },
+    {
+      "Identity": "Z:\\יד תשפו\\סטרו יהודית\\dotnet\\webapi-hw\\webapiProject\\wwwroot\\index.html",
+      "SourceId": "webapiProject",
+      "SourceType": "Discovered",
+      "ContentRoot": "Z:\\יד תשפו\\סטרו יהודית\\dotnet\\webapi-hw\\webapiProject\\wwwroot\\",
+      "BasePath": "_content/webapiProject",
+      "RelativePath": "index#[.{fingerprint}]?.html",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "jf41qa7n6y",
+      "Integrity": "r77U9ylwqpdKGLDDHn6Ob2Q9O77BA1DPKJMftEcvtfM=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\index.html"
+    },
+    {
+      "Identity": "Z:\\יד תשפו\\סטרו יהודית\\dotnet\\webapi-hw\\webapiProject\\wwwroot\\js\\login.js",
+      "SourceId": "webapiProject",
+      "SourceType": "Discovered",
+      "ContentRoot": "Z:\\יד תשפו\\סטרו יהודית\\dotnet\\webapi-hw\\webapiProject\\wwwroot\\",
+      "BasePath": "_content/webapiProject",
+      "RelativePath": "js/login#[.{fingerprint}]?.js",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "n4k4g1oz7s",
+      "Integrity": "5zKreulB5jEG7467J5I9uM8Bn90Nlxea56G9n2XaNSw=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\js\\login.js"
+    },
+    {
+      "Identity": "Z:\\יד תשפו\\סטרו יהודית\\dotnet\\webapi-hw\\webapiProject\\wwwroot\\js\\site.js",
+      "SourceId": "webapiProject",
+      "SourceType": "Discovered",
+      "ContentRoot": "Z:\\יד תשפו\\סטרו יהודית\\dotnet\\webapi-hw\\webapiProject\\wwwroot\\",
+      "BasePath": "_content/webapiProject",
+      "RelativePath": "js/site#[.{fingerprint}]?.js",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "26drgkeebj",
+      "Integrity": "lkQsDAMPOKqWojFxh/j7h4I3rL2s8VSJsvDhvbuJank=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\js\\site.js"
+    },
+    {
+      "Identity": "Z:\\יד תשפו\\סטרו יהודית\\dotnet\\webapi-hw\\webapiProject\\wwwroot\\js\\users.js",
+      "SourceId": "webapiProject",
+      "SourceType": "Discovered",
+      "ContentRoot": "Z:\\יד תשפו\\סטרו יהודית\\dotnet\\webapi-hw\\webapiProject\\wwwroot\\",
+      "BasePath": "_content/webapiProject",
+      "RelativePath": "js/users#[.{fingerprint}]?.js",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "i4qng43zny",
+      "Integrity": "/ourjb0Ba0nSsUH8Yfnwo9Awm6RRRoUYeI7Tb96Dle0=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\js\\users.js"
+    },
+    {
+      "Identity": "Z:\\יד תשפו\\סטרו יהודית\\dotnet\\webapi-hw\\webapiProject\\wwwroot\\login.html",
+      "SourceId": "webapiProject",
+      "SourceType": "Discovered",
+      "ContentRoot": "Z:\\יד תשפו\\סטרו יהודית\\dotnet\\webapi-hw\\webapiProject\\wwwroot\\",
+      "BasePath": "_content/webapiProject",
+      "RelativePath": "login#[.{fingerprint}]?.html",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "3166szjx1p",
+      "Integrity": "B9xf8dM1Rmtti8MudiTp2i6xu53zwe7b6KtN6vZKMFc=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\login.html"
+    },
+    {
+      "Identity": "Z:\\יד תשפו\\סטרו יהודית\\dotnet\\webapi-hw\\webapiProject\\wwwroot\\users.html",
+      "SourceId": "webapiProject",
+      "SourceType": "Discovered",
+      "ContentRoot": "Z:\\יד תשפו\\סטרו יהודית\\dotnet\\webapi-hw\\webapiProject\\wwwroot\\",
+      "BasePath": "_content/webapiProject",
+      "RelativePath": "users#[.{fingerprint}]?.html",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "s8u6mlrlr0",
+      "Integrity": "ZOdqpOUnMn7CB9pZKfrFQz/82+wmnPlXkoAU4OGl4SI=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\users.html"
+    }
+  ],
+  "Endpoints": [
+    {
+      "Route": "css/site.css",
+      "AssetFile": "Z:\\יד תשפו\\סטרו יהודית\\dotnet\\webapi-hw\\webapiProject\\obj\\Debug\\net9.0\\compressed\\6g6fzkwa4e-zoxlk5se5i.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.004651162791"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "214"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"MrkGjfJbtiTQKCqzljej72Njbw6vWKiTb/Xs3LUMWco=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 10 Dec 2025 07:40:08 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"06WPOIW5/mIO+16lWWyaJd8OL4taYJX8l7d24pTFPC4=\""
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-06WPOIW5/mIO+16lWWyaJd8OL4taYJX8l7d24pTFPC4="
+        }
+      ]
+    },
+    {
+      "Route": "css/site.css",
+      "AssetFile": "Z:\\יד תשפו\\סטרו יהודית\\dotnet\\webapi-hw\\webapiProject\\wwwroot\\css\\site.css",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "332"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"06WPOIW5/mIO+16lWWyaJd8OL4taYJX8l7d24pTFPC4=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 10 Dec 2025 07:40:08 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-06WPOIW5/mIO+16lWWyaJd8OL4taYJX8l7d24pTFPC4="
+        }
+      ]
+    },
+    {
+      "Route": "css/site.css.gz",
+      "AssetFile": "Z:\\יד תשפו\\סטרו יהודית\\dotnet\\webapi-hw\\webapiProject\\obj\\Debug\\net9.0\\compressed\\6g6fzkwa4e-zoxlk5se5i.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "214"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"MrkGjfJbtiTQKCqzljej72Njbw6vWKiTb/Xs3LUMWco=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 10 Dec 2025 07:40:08 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-MrkGjfJbtiTQKCqzljej72Njbw6vWKiTb/Xs3LUMWco="
+        }
+      ]
+    },
+    {
+      "Route": "css/site.zoxlk5se5i.css",
+      "AssetFile": "Z:\\יד תשפו\\סטרו יהודית\\dotnet\\webapi-hw\\webapiProject\\obj\\Debug\\net9.0\\compressed\\6g6fzkwa4e-zoxlk5se5i.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.004651162791"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "214"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"MrkGjfJbtiTQKCqzljej72Njbw6vWKiTb/Xs3LUMWco=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 10 Dec 2025 07:40:08 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"06WPOIW5/mIO+16lWWyaJd8OL4taYJX8l7d24pTFPC4=\""
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "zoxlk5se5i"
+        },
+        {
+          "Name": "label",
+          "Value": "css/site.css"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-06WPOIW5/mIO+16lWWyaJd8OL4taYJX8l7d24pTFPC4="
+        }
+      ]
+    },
+    {
+      "Route": "css/site.zoxlk5se5i.css",
+      "AssetFile": "Z:\\יד תשפו\\סטרו יהודית\\dotnet\\webapi-hw\\webapiProject\\wwwroot\\css\\site.css",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "332"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"06WPOIW5/mIO+16lWWyaJd8OL4taYJX8l7d24pTFPC4=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 10 Dec 2025 07:40:08 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "zoxlk5se5i"
+        },
+        {
+          "Name": "label",
+          "Value": "css/site.css"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-06WPOIW5/mIO+16lWWyaJd8OL4taYJX8l7d24pTFPC4="
+        }
+      ]
+    },
+    {
+      "Route": "css/site.zoxlk5se5i.css.gz",
+      "AssetFile": "Z:\\יד תשפו\\סטרו יהודית\\dotnet\\webapi-hw\\webapiProject\\obj\\Debug\\net9.0\\compressed\\6g6fzkwa4e-zoxlk5se5i.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "214"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"MrkGjfJbtiTQKCqzljej72Njbw6vWKiTb/Xs3LUMWco=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 10 Dec 2025 07:40:08 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "zoxlk5se5i"
+        },
+        {
+          "Name": "label",
+          "Value": "css/site.css.gz"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-MrkGjfJbtiTQKCqzljej72Njbw6vWKiTb/Xs3LUMWco="
+        }
+      ]
+    },
+    {
+      "Route": "index.html",
+      "AssetFile": "Z:\\יד תשפו\\סטרו יהודית\\dotnet\\webapi-hw\\webapiProject\\obj\\Debug\\net9.0\\compressed\\johvrdl4x5-jf41qa7n6y.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.001706484642"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "585"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"s7AX6jQCOIWZkqsaACPQxkiwBDQMDQR6wd9saw9q8TY=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 23 Dec 2025 17:41:31 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/html"
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"r77U9ylwqpdKGLDDHn6Ob2Q9O77BA1DPKJMftEcvtfM=\""
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-r77U9ylwqpdKGLDDHn6Ob2Q9O77BA1DPKJMftEcvtfM="
+        }
+      ]
+    },
+    {
+      "Route": "index.html",
+      "AssetFile": "Z:\\יד תשפו\\סטרו יהודית\\dotnet\\webapi-hw\\webapiProject\\wwwroot\\index.html",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "1373"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/html"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"r77U9ylwqpdKGLDDHn6Ob2Q9O77BA1DPKJMftEcvtfM=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 23 Dec 2025 17:41:31 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-r77U9ylwqpdKGLDDHn6Ob2Q9O77BA1DPKJMftEcvtfM="
+        }
+      ]
+    },
+    {
+      "Route": "index.html.gz",
+      "AssetFile": "Z:\\יד תשפו\\סטרו יהודית\\dotnet\\webapi-hw\\webapiProject\\obj\\Debug\\net9.0\\compressed\\johvrdl4x5-jf41qa7n6y.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "585"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/html"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"s7AX6jQCOIWZkqsaACPQxkiwBDQMDQR6wd9saw9q8TY=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 23 Dec 2025 17:41:31 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-s7AX6jQCOIWZkqsaACPQxkiwBDQMDQR6wd9saw9q8TY="
+        }
+      ]
+    },
+    {
+      "Route": "index.jf41qa7n6y.html",
+      "AssetFile": "Z:\\יד תשפו\\סטרו יהודית\\dotnet\\webapi-hw\\webapiProject\\obj\\Debug\\net9.0\\compressed\\johvrdl4x5-jf41qa7n6y.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.001706484642"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "585"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"s7AX6jQCOIWZkqsaACPQxkiwBDQMDQR6wd9saw9q8TY=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 23 Dec 2025 17:41:31 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/html"
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"r77U9ylwqpdKGLDDHn6Ob2Q9O77BA1DPKJMftEcvtfM=\""
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "jf41qa7n6y"
+        },
+        {
+          "Name": "label",
+          "Value": "index.html"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-r77U9ylwqpdKGLDDHn6Ob2Q9O77BA1DPKJMftEcvtfM="
+        }
+      ]
+    },
+    {
+      "Route": "index.jf41qa7n6y.html",
+      "AssetFile": "Z:\\יד תשפו\\סטרו יהודית\\dotnet\\webapi-hw\\webapiProject\\wwwroot\\index.html",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "1373"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/html"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"r77U9ylwqpdKGLDDHn6Ob2Q9O77BA1DPKJMftEcvtfM=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 23 Dec 2025 17:41:31 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "jf41qa7n6y"
+        },
+        {
+          "Name": "label",
+          "Value": "index.html"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-r77U9ylwqpdKGLDDHn6Ob2Q9O77BA1DPKJMftEcvtfM="
+        }
+      ]
+    },
+    {
+      "Route": "index.jf41qa7n6y.html.gz",
+      "AssetFile": "Z:\\יד תשפו\\סטרו יהודית\\dotnet\\webapi-hw\\webapiProject\\obj\\Debug\\net9.0\\compressed\\johvrdl4x5-jf41qa7n6y.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "585"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/html"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"s7AX6jQCOIWZkqsaACPQxkiwBDQMDQR6wd9saw9q8TY=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 23 Dec 2025 17:41:31 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "jf41qa7n6y"
+        },
+        {
+          "Name": "label",
+          "Value": "index.html.gz"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-s7AX6jQCOIWZkqsaACPQxkiwBDQMDQR6wd9saw9q8TY="
+        }
+      ]
+    },
+    {
+      "Route": "js/login.js",
+      "AssetFile": "Z:\\יד תשפו\\סטרו יהודית\\dotnet\\webapi-hw\\webapiProject\\obj\\Debug\\net9.0\\compressed\\h9prtap6ba-n4k4g1oz7s.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.001338688086"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "746"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"ZJ00LDl5tWmvJY+4+/EZ/Fyl3c8oY7jCHjVlBkbl4uM=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 23 Dec 2025 18:53:51 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"5zKreulB5jEG7467J5I9uM8Bn90Nlxea56G9n2XaNSw=\""
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-5zKreulB5jEG7467J5I9uM8Bn90Nlxea56G9n2XaNSw="
+        }
+      ]
+    },
+    {
+      "Route": "js/login.js",
+      "AssetFile": "Z:\\יד תשפו\\סטרו יהודית\\dotnet\\webapi-hw\\webapiProject\\wwwroot\\js\\login.js",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "1898"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"5zKreulB5jEG7467J5I9uM8Bn90Nlxea56G9n2XaNSw=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 23 Dec 2025 18:53:51 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-5zKreulB5jEG7467J5I9uM8Bn90Nlxea56G9n2XaNSw="
+        }
+      ]
+    },
+    {
+      "Route": "js/login.js.gz",
+      "AssetFile": "Z:\\יד תשפו\\סטרו יהודית\\dotnet\\webapi-hw\\webapiProject\\obj\\Debug\\net9.0\\compressed\\h9prtap6ba-n4k4g1oz7s.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "746"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"ZJ00LDl5tWmvJY+4+/EZ/Fyl3c8oY7jCHjVlBkbl4uM=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 23 Dec 2025 18:53:51 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-ZJ00LDl5tWmvJY+4+/EZ/Fyl3c8oY7jCHjVlBkbl4uM="
+        }
+      ]
+    },
+    {
+      "Route": "js/login.n4k4g1oz7s.js",
+      "AssetFile": "Z:\\יד תשפו\\סטרו יהודית\\dotnet\\webapi-hw\\webapiProject\\obj\\Debug\\net9.0\\compressed\\h9prtap6ba-n4k4g1oz7s.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.001338688086"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "746"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"ZJ00LDl5tWmvJY+4+/EZ/Fyl3c8oY7jCHjVlBkbl4uM=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 23 Dec 2025 18:53:51 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"5zKreulB5jEG7467J5I9uM8Bn90Nlxea56G9n2XaNSw=\""
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "n4k4g1oz7s"
+        },
+        {
+          "Name": "label",
+          "Value": "js/login.js"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-5zKreulB5jEG7467J5I9uM8Bn90Nlxea56G9n2XaNSw="
+        }
+      ]
+    },
+    {
+      "Route": "js/login.n4k4g1oz7s.js",
+      "AssetFile": "Z:\\יד תשפו\\סטרו יהודית\\dotnet\\webapi-hw\\webapiProject\\wwwroot\\js\\login.js",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "1898"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"5zKreulB5jEG7467J5I9uM8Bn90Nlxea56G9n2XaNSw=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 23 Dec 2025 18:53:51 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "n4k4g1oz7s"
+        },
+        {
+          "Name": "label",
+          "Value": "js/login.js"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-5zKreulB5jEG7467J5I9uM8Bn90Nlxea56G9n2XaNSw="
+        }
+      ]
+    },
+    {
+      "Route": "js/login.n4k4g1oz7s.js.gz",
+      "AssetFile": "Z:\\יד תשפו\\סטרו יהודית\\dotnet\\webapi-hw\\webapiProject\\obj\\Debug\\net9.0\\compressed\\h9prtap6ba-n4k4g1oz7s.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "746"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"ZJ00LDl5tWmvJY+4+/EZ/Fyl3c8oY7jCHjVlBkbl4uM=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 23 Dec 2025 18:53:51 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "n4k4g1oz7s"
+        },
+        {
+          "Name": "label",
+          "Value": "js/login.js.gz"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-ZJ00LDl5tWmvJY+4+/EZ/Fyl3c8oY7jCHjVlBkbl4uM="
+        }
+      ]
+    },
+    {
+      "Route": "js/site.26drgkeebj.js",
+      "AssetFile": "Z:\\יד תשפו\\סטרו יהודית\\dotnet\\webapi-hw\\webapiProject\\obj\\Debug\\net9.0\\compressed\\czw3g7jrs5-26drgkeebj.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.000893655049"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "1118"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"kQOt8iRBTksVCxkqn21KHN8xaQwYAutOoR5yo2HhgYY=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 23 Dec 2025 17:48:00 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"lkQsDAMPOKqWojFxh/j7h4I3rL2s8VSJsvDhvbuJank=\""
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "26drgkeebj"
+        },
+        {
+          "Name": "label",
+          "Value": "js/site.js"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-lkQsDAMPOKqWojFxh/j7h4I3rL2s8VSJsvDhvbuJank="
+        }
+      ]
+    },
+    {
+      "Route": "js/site.26drgkeebj.js",
+      "AssetFile": "Z:\\יד תשפו\\סטרו יהודית\\dotnet\\webapi-hw\\webapiProject\\wwwroot\\js\\site.js",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "3859"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"lkQsDAMPOKqWojFxh/j7h4I3rL2s8VSJsvDhvbuJank=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 23 Dec 2025 17:48:00 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "26drgkeebj"
+        },
+        {
+          "Name": "label",
+          "Value": "js/site.js"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-lkQsDAMPOKqWojFxh/j7h4I3rL2s8VSJsvDhvbuJank="
+        }
+      ]
+    },
+    {
+      "Route": "js/site.26drgkeebj.js.gz",
+      "AssetFile": "Z:\\יד תשפו\\סטרו יהודית\\dotnet\\webapi-hw\\webapiProject\\obj\\Debug\\net9.0\\compressed\\czw3g7jrs5-26drgkeebj.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "1118"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"kQOt8iRBTksVCxkqn21KHN8xaQwYAutOoR5yo2HhgYY=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 23 Dec 2025 17:48:00 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "26drgkeebj"
+        },
+        {
+          "Name": "label",
+          "Value": "js/site.js.gz"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-kQOt8iRBTksVCxkqn21KHN8xaQwYAutOoR5yo2HhgYY="
+        }
+      ]
+    },
+    {
+      "Route": "js/site.js",
+      "AssetFile": "Z:\\יד תשפו\\סטרו יהודית\\dotnet\\webapi-hw\\webapiProject\\obj\\Debug\\net9.0\\compressed\\czw3g7jrs5-26drgkeebj.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.000893655049"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "1118"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"kQOt8iRBTksVCxkqn21KHN8xaQwYAutOoR5yo2HhgYY=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 23 Dec 2025 17:48:00 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"lkQsDAMPOKqWojFxh/j7h4I3rL2s8VSJsvDhvbuJank=\""
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-lkQsDAMPOKqWojFxh/j7h4I3rL2s8VSJsvDhvbuJank="
+        }
+      ]
+    },
+    {
+      "Route": "js/site.js",
+      "AssetFile": "Z:\\יד תשפו\\סטרו יהודית\\dotnet\\webapi-hw\\webapiProject\\wwwroot\\js\\site.js",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "3859"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"lkQsDAMPOKqWojFxh/j7h4I3rL2s8VSJsvDhvbuJank=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 23 Dec 2025 17:48:00 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-lkQsDAMPOKqWojFxh/j7h4I3rL2s8VSJsvDhvbuJank="
+        }
+      ]
+    },
+    {
+      "Route": "js/site.js.gz",
+      "AssetFile": "Z:\\יד תשפו\\סטרו יהודית\\dotnet\\webapi-hw\\webapiProject\\obj\\Debug\\net9.0\\compressed\\czw3g7jrs5-26drgkeebj.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "1118"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"kQOt8iRBTksVCxkqn21KHN8xaQwYAutOoR5yo2HhgYY=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 23 Dec 2025 17:48:00 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-kQOt8iRBTksVCxkqn21KHN8xaQwYAutOoR5yo2HhgYY="
+        }
+      ]
+    },
+    {
+      "Route": "js/users.i4qng43zny.js",
+      "AssetFile": "Z:\\יד תשפו\\סטרו יהודית\\dotnet\\webapi-hw\\webapiProject\\obj\\Debug\\net9.0\\compressed\\nsafkg7r4z-i4qng43zny.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.000923361034"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "1082"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"jgyA3t+1s1Bnji2DDhA1KjHWZdKfs+mZXxr/X7zzbL4=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 10 Dec 2025 07:40:08 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"/ourjb0Ba0nSsUH8Yfnwo9Awm6RRRoUYeI7Tb96Dle0=\""
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "i4qng43zny"
+        },
+        {
+          "Name": "label",
+          "Value": "js/users.js"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-/ourjb0Ba0nSsUH8Yfnwo9Awm6RRRoUYeI7Tb96Dle0="
+        }
+      ]
+    },
+    {
+      "Route": "js/users.i4qng43zny.js",
+      "AssetFile": "Z:\\יד תשפו\\סטרו יהודית\\dotnet\\webapi-hw\\webapiProject\\wwwroot\\js\\users.js",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "3926"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"/ourjb0Ba0nSsUH8Yfnwo9Awm6RRRoUYeI7Tb96Dle0=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 10 Dec 2025 07:40:08 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "i4qng43zny"
+        },
+        {
+          "Name": "label",
+          "Value": "js/users.js"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-/ourjb0Ba0nSsUH8Yfnwo9Awm6RRRoUYeI7Tb96Dle0="
+        }
+      ]
+    },
+    {
+      "Route": "js/users.i4qng43zny.js.gz",
+      "AssetFile": "Z:\\יד תשפו\\סטרו יהודית\\dotnet\\webapi-hw\\webapiProject\\obj\\Debug\\net9.0\\compressed\\nsafkg7r4z-i4qng43zny.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "1082"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"jgyA3t+1s1Bnji2DDhA1KjHWZdKfs+mZXxr/X7zzbL4=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 10 Dec 2025 07:40:08 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "i4qng43zny"
+        },
+        {
+          "Name": "label",
+          "Value": "js/users.js.gz"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-jgyA3t+1s1Bnji2DDhA1KjHWZdKfs+mZXxr/X7zzbL4="
+        }
+      ]
+    },
+    {
+      "Route": "js/users.js",
+      "AssetFile": "Z:\\יד תשפו\\סטרו יהודית\\dotnet\\webapi-hw\\webapiProject\\obj\\Debug\\net9.0\\compressed\\nsafkg7r4z-i4qng43zny.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.000923361034"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "1082"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"jgyA3t+1s1Bnji2DDhA1KjHWZdKfs+mZXxr/X7zzbL4=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 10 Dec 2025 07:40:08 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"/ourjb0Ba0nSsUH8Yfnwo9Awm6RRRoUYeI7Tb96Dle0=\""
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-/ourjb0Ba0nSsUH8Yfnwo9Awm6RRRoUYeI7Tb96Dle0="
+        }
+      ]
+    },
+    {
+      "Route": "js/users.js",
+      "AssetFile": "Z:\\יד תשפו\\סטרו יהודית\\dotnet\\webapi-hw\\webapiProject\\wwwroot\\js\\users.js",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "3926"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"/ourjb0Ba0nSsUH8Yfnwo9Awm6RRRoUYeI7Tb96Dle0=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 10 Dec 2025 07:40:08 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-/ourjb0Ba0nSsUH8Yfnwo9Awm6RRRoUYeI7Tb96Dle0="
+        }
+      ]
+    },
+    {
+      "Route": "js/users.js.gz",
+      "AssetFile": "Z:\\יד תשפו\\סטרו יהודית\\dotnet\\webapi-hw\\webapiProject\\obj\\Debug\\net9.0\\compressed\\nsafkg7r4z-i4qng43zny.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "1082"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"jgyA3t+1s1Bnji2DDhA1KjHWZdKfs+mZXxr/X7zzbL4=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 10 Dec 2025 07:40:08 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-jgyA3t+1s1Bnji2DDhA1KjHWZdKfs+mZXxr/X7zzbL4="
+        }
+      ]
+    },
+    {
+      "Route": "login.3166szjx1p.html",
+      "AssetFile": "Z:\\יד תשפו\\סטרו יהודית\\dotnet\\webapi-hw\\webapiProject\\obj\\Debug\\net9.0\\compressed\\31hjkjhhf4-3166szjx1p.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.003460207612"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "288"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"6wFhsOGY8OeroU3USK4pUWpmHB+wWWJSiZTghEf4m4Y=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 23 Dec 2025 17:09:43 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/html"
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"B9xf8dM1Rmtti8MudiTp2i6xu53zwe7b6KtN6vZKMFc=\""
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "3166szjx1p"
+        },
+        {
+          "Name": "label",
+          "Value": "login.html"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-B9xf8dM1Rmtti8MudiTp2i6xu53zwe7b6KtN6vZKMFc="
+        }
+      ]
+    },
+    {
+      "Route": "login.3166szjx1p.html",
+      "AssetFile": "Z:\\יד תשפו\\סטרו יהודית\\dotnet\\webapi-hw\\webapiProject\\wwwroot\\login.html",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "463"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/html"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"B9xf8dM1Rmtti8MudiTp2i6xu53zwe7b6KtN6vZKMFc=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 23 Dec 2025 17:09:43 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "3166szjx1p"
+        },
+        {
+          "Name": "label",
+          "Value": "login.html"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-B9xf8dM1Rmtti8MudiTp2i6xu53zwe7b6KtN6vZKMFc="
+        }
+      ]
+    },
+    {
+      "Route": "login.3166szjx1p.html.gz",
+      "AssetFile": "Z:\\יד תשפו\\סטרו יהודית\\dotnet\\webapi-hw\\webapiProject\\obj\\Debug\\net9.0\\compressed\\31hjkjhhf4-3166szjx1p.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "288"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/html"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"6wFhsOGY8OeroU3USK4pUWpmHB+wWWJSiZTghEf4m4Y=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 23 Dec 2025 17:09:43 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "3166szjx1p"
+        },
+        {
+          "Name": "label",
+          "Value": "login.html.gz"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-6wFhsOGY8OeroU3USK4pUWpmHB+wWWJSiZTghEf4m4Y="
+        }
+      ]
+    },
+    {
+      "Route": "login.html",
+      "AssetFile": "Z:\\יד תשפו\\סטרו יהודית\\dotnet\\webapi-hw\\webapiProject\\obj\\Debug\\net9.0\\compressed\\31hjkjhhf4-3166szjx1p.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.003460207612"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "288"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"6wFhsOGY8OeroU3USK4pUWpmHB+wWWJSiZTghEf4m4Y=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 23 Dec 2025 17:09:43 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/html"
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"B9xf8dM1Rmtti8MudiTp2i6xu53zwe7b6KtN6vZKMFc=\""
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-B9xf8dM1Rmtti8MudiTp2i6xu53zwe7b6KtN6vZKMFc="
+        }
+      ]
+    },
+    {
+      "Route": "login.html",
+      "AssetFile": "Z:\\יד תשפו\\סטרו יהודית\\dotnet\\webapi-hw\\webapiProject\\wwwroot\\login.html",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "463"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/html"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"B9xf8dM1Rmtti8MudiTp2i6xu53zwe7b6KtN6vZKMFc=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 23 Dec 2025 17:09:43 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-B9xf8dM1Rmtti8MudiTp2i6xu53zwe7b6KtN6vZKMFc="
+        }
+      ]
+    },
+    {
+      "Route": "login.html.gz",
+      "AssetFile": "Z:\\יד תשפו\\סטרו יהודית\\dotnet\\webapi-hw\\webapiProject\\obj\\Debug\\net9.0\\compressed\\31hjkjhhf4-3166szjx1p.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "288"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/html"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"6wFhsOGY8OeroU3USK4pUWpmHB+wWWJSiZTghEf4m4Y=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 23 Dec 2025 17:09:43 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-6wFhsOGY8OeroU3USK4pUWpmHB+wWWJSiZTghEf4m4Y="
+        }
+      ]
+    },
+    {
+      "Route": "users.html",
+      "AssetFile": "Z:\\יד תשפו\\סטרו יהודית\\dotnet\\webapi-hw\\webapiProject\\obj\\Debug\\net9.0\\compressed\\95my4a7huu-s8u6mlrlr0.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.001814882033"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "550"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"H8t6wMfBG/MVdoxA202ife6hDmguqMnNm+wtHDC69wY=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 10 Dec 2025 07:40:08 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/html"
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"ZOdqpOUnMn7CB9pZKfrFQz/82+wmnPlXkoAU4OGl4SI=\""
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-ZOdqpOUnMn7CB9pZKfrFQz/82+wmnPlXkoAU4OGl4SI="
+        }
+      ]
+    },
+    {
+      "Route": "users.html",
+      "AssetFile": "Z:\\יד תשפו\\סטרו יהודית\\dotnet\\webapi-hw\\webapiProject\\wwwroot\\users.html",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "1338"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/html"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"ZOdqpOUnMn7CB9pZKfrFQz/82+wmnPlXkoAU4OGl4SI=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 10 Dec 2025 07:40:08 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-ZOdqpOUnMn7CB9pZKfrFQz/82+wmnPlXkoAU4OGl4SI="
+        }
+      ]
+    },
+    {
+      "Route": "users.html.gz",
+      "AssetFile": "Z:\\יד תשפו\\סטרו יהודית\\dotnet\\webapi-hw\\webapiProject\\obj\\Debug\\net9.0\\compressed\\95my4a7huu-s8u6mlrlr0.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "550"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/html"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"H8t6wMfBG/MVdoxA202ife6hDmguqMnNm+wtHDC69wY=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 10 Dec 2025 07:40:08 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-H8t6wMfBG/MVdoxA202ife6hDmguqMnNm+wtHDC69wY="
+        }
+      ]
+    },
+    {
+      "Route": "users.s8u6mlrlr0.html",
+      "AssetFile": "Z:\\יד תשפו\\סטרו יהודית\\dotnet\\webapi-hw\\webapiProject\\obj\\Debug\\net9.0\\compressed\\95my4a7huu-s8u6mlrlr0.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.001814882033"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "550"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"H8t6wMfBG/MVdoxA202ife6hDmguqMnNm+wtHDC69wY=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 10 Dec 2025 07:40:08 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/html"
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"ZOdqpOUnMn7CB9pZKfrFQz/82+wmnPlXkoAU4OGl4SI=\""
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "s8u6mlrlr0"
+        },
+        {
+          "Name": "label",
+          "Value": "users.html"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-ZOdqpOUnMn7CB9pZKfrFQz/82+wmnPlXkoAU4OGl4SI="
+        }
+      ]
+    },
+    {
+      "Route": "users.s8u6mlrlr0.html",
+      "AssetFile": "Z:\\יד תשפו\\סטרו יהודית\\dotnet\\webapi-hw\\webapiProject\\wwwroot\\users.html",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "1338"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/html"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"ZOdqpOUnMn7CB9pZKfrFQz/82+wmnPlXkoAU4OGl4SI=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 10 Dec 2025 07:40:08 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "s8u6mlrlr0"
+        },
+        {
+          "Name": "label",
+          "Value": "users.html"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-ZOdqpOUnMn7CB9pZKfrFQz/82+wmnPlXkoAU4OGl4SI="
+        }
+      ]
+    },
+    {
+      "Route": "users.s8u6mlrlr0.html.gz",
+      "AssetFile": "Z:\\יד תשפו\\סטרו יהודית\\dotnet\\webapi-hw\\webapiProject\\obj\\Debug\\net9.0\\compressed\\95my4a7huu-s8u6mlrlr0.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "550"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/html"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"H8t6wMfBG/MVdoxA202ife6hDmguqMnNm+wtHDC69wY=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 10 Dec 2025 07:40:08 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "s8u6mlrlr0"
+        },
+        {
+          "Name": "label",
+          "Value": "users.html.gz"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-H8t6wMfBG/MVdoxA202ife6hDmguqMnNm+wtHDC69wY="
+        }
+      ]
+    }
+  ]
+}
+=======
+{"Version":1,"Hash":"TO46f9oXeJxcFewtJNFkSUGTVzHDUUcxjSdmi8BUQi0=","Source":"webapiProject","BasePath":"/","Mode":"Root","ManifestType":"Build","ReferencedProjectsConfiguration":[],"DiscoveryPatterns":[{"Name":"webapiProject\\wwwroot","Source":"webapiProject","ContentRoot":"C:\\Users\\user1\\Documents\\יהודית\\תכנות שנה ב\\webapi\\webapi-hw\\webapiProject\\wwwroot\\","BasePath":"/","Pattern":"**"}],"Assets":[{"Identity":"C:\\Users\\user1\\Documents\\יהודית\\תכנות שנה ב\\webapi\\webapi-hw\\webapiProject\\obj\\Debug\\net9.0\\compressed\\5t00sl41dj-{0}-s8u6mlrlr0-s8u6mlrlr0.gz","SourceId":"webapiProject","SourceType":"Discovered","ContentRoot":"C:\\Users\\user1\\Documents\\יהודית\\תכנות שנה ב\\webapi\\webapi-hw\\webapiProject\\obj\\Debug\\net9.0\\compressed\\","BasePath":"/","RelativePath":"users#[.{fingerprint=s8u6mlrlr0}]?.html.gz","AssetKind":"All","AssetMode":"All","AssetRole":"Alternative","AssetMergeBehavior":"","AssetMergeSource":"","RelatedAsset":"C:\\Users\\user1\\Documents\\יהודית\\תכנות שנה ב\\webapi\\webapi-hw\\webapiProject\\wwwroot\\users.html","AssetTraitName":"Content-Encoding","AssetTraitValue":"gzip","Fingerprint":"7yxdqpkdyh","Integrity":"H8t6wMfBG/MVdoxA202ife6hDmguqMnNm+wtHDC69wY=","CopyToOutputDirectory":"Never","CopyToPublishDirectory":"PreserveNewest","OriginalItemSpec":"C:\\Users\\user1\\Documents\\יהודית\\תכנות שנה ב\\webapi\\webapi-hw\\webapiProject\\wwwroot\\users.html","FileLength":550,"LastWriteTime":"2025-12-08T20:53:56+00:00"},{"Identity":"C:\\Users\\user1\\Documents\\יהודית\\תכנות שנה ב\\webapi\\webapi-hw\\webapiProject\\obj\\Debug\\net9.0\\compressed\\6ki73bohb6-{0}-omcw2knpys-omcw2knpys.gz","SourceId":"webapiProject","SourceType":"Discovered","ContentRoot":"C:\\Users\\user1\\Documents\\יהודית\\תכנות שנה ב\\webapi\\webapi-hw\\webapiProject\\obj\\Debug\\net9.0\\compressed\\","BasePath":"/","RelativePath":"index#[.{fingerprint=omcw2knpys}]?.html.gz","AssetKind":"All","AssetMode":"All","AssetRole":"Alternative","AssetMergeBehavior":"","AssetMergeSource":"","RelatedAsset":"C:\\Users\\user1\\Documents\\יהודית\\תכנות שנה ב\\webapi\\webapi-hw\\webapiProject\\wwwroot\\index.html","AssetTraitName":"Content-Encoding","AssetTraitValue":"gzip","Fingerprint":"7lfewjndmw","Integrity":"a0KyBr5e130rIh7H3p/nYG2LVQwtX1niDMLYBxdjyJI=","CopyToOutputDirectory":"Never","CopyToPublishDirectory":"PreserveNewest","OriginalItemSpec":"C:\\Users\\user1\\Documents\\יהודית\\תכנות שנה ב\\webapi\\webapi-hw\\webapiProject\\wwwroot\\index.html","FileLength":586,"LastWriteTime":"2025-12-21T08:22:43+00:00"},{"Identity":"C:\\Users\\user1\\Documents\\יהודית\\תכנות שנה ב\\webapi\\webapi-hw\\webapiProject\\obj\\Debug\\net9.0\\compressed\\l18k766xbk-{0}-i4qng43zny-i4qng43zny.gz","SourceId":"webapiProject","SourceType":"Discovered","ContentRoot":"C:\\Users\\user1\\Documents\\יהודית\\תכנות שנה ב\\webapi\\webapi-hw\\webapiProject\\obj\\Debug\\net9.0\\compressed\\","BasePath":"/","RelativePath":"js/users#[.{fingerprint=i4qng43zny}]?.js.gz","AssetKind":"All","AssetMode":"All","AssetRole":"Alternative","AssetMergeBehavior":"","AssetMergeSource":"","RelatedAsset":"C:\\Users\\user1\\Documents\\יהודית\\תכנות שנה ב\\webapi\\webapi-hw\\webapiProject\\wwwroot\\js\\users.js","AssetTraitName":"Content-Encoding","AssetTraitValue":"gzip","Fingerprint":"y7j5ohudnn","Integrity":"jgyA3t+1s1Bnji2DDhA1KjHWZdKfs+mZXxr/X7zzbL4=","CopyToOutputDirectory":"Never","CopyToPublishDirectory":"PreserveNewest","OriginalItemSpec":"C:\\Users\\user1\\Documents\\יהודית\\תכנות שנה ב\\webapi\\webapi-hw\\webapiProject\\wwwroot\\js\\users.js","FileLength":1082,"LastWriteTime":"2025-12-21T07:48:54+00:00"},{"Identity":"C:\\Users\\user1\\Documents\\יהודית\\תכנות שנה ב\\webapi\\webapi-hw\\webapiProject\\obj\\Debug\\net9.0\\compressed\\paw2dho8yu-{0}-zoxlk5se5i-zoxlk5se5i.gz","SourceId":"webapiProject","SourceType":"Discovered","ContentRoot":"C:\\Users\\user1\\Documents\\יהודית\\תכנות שנה ב\\webapi\\webapi-hw\\webapiProject\\obj\\Debug\\net9.0\\compressed\\","BasePath":"/","RelativePath":"css/site#[.{fingerprint=zoxlk5se5i}]?.css.gz","AssetKind":"All","AssetMode":"All","AssetRole":"Alternative","AssetMergeBehavior":"","AssetMergeSource":"","RelatedAsset":"C:\\Users\\user1\\Documents\\יהודית\\תכנות שנה ב\\webapi\\webapi-hw\\webapiProject\\wwwroot\\css\\site.css","AssetTraitName":"Content-Encoding","AssetTraitValue":"gzip","Fingerprint":"6iwh808co5","Integrity":"MrkGjfJbtiTQKCqzljej72Njbw6vWKiTb/Xs3LUMWco=","CopyToOutputDirectory":"Never","CopyToPublishDirectory":"PreserveNewest","OriginalItemSpec":"C:\\Users\\user1\\Documents\\יהודית\\תכנות שנה ב\\webapi\\webapi-hw\\webapiProject\\wwwroot\\css\\site.css","FileLength":214,"LastWriteTime":"2025-12-03T15:09:04+00:00"},{"Identity":"C:\\Users\\user1\\Documents\\יהודית\\תכנות שנה ב\\webapi\\webapi-hw\\webapiProject\\obj\\Debug\\net9.0\\compressed\\v1s614186v-{0}-tve4dv9lp8-tve4dv9lp8.gz","SourceId":"webapiProject","SourceType":"Discovered","ContentRoot":"C:\\Users\\user1\\Documents\\יהודית\\תכנות שנה ב\\webapi\\webapi-hw\\webapiProject\\obj\\Debug\\net9.0\\compressed\\","BasePath":"/","RelativePath":"js/site#[.{fingerprint=tve4dv9lp8}]?.js.gz","AssetKind":"All","AssetMode":"All","AssetRole":"Alternative","AssetMergeBehavior":"","AssetMergeSource":"","RelatedAsset":"C:\\Users\\user1\\Documents\\יהודית\\תכנות שנה ב\\webapi\\webapi-hw\\webapiProject\\wwwroot\\js\\site.js","AssetTraitName":"Content-Encoding","AssetTraitValue":"gzip","Fingerprint":"km7dq40sta","Integrity":"JK4N2BM02g/5DOxYndeBnYxsh4nN5X/aa+Tdk3Vd/IM=","CopyToOutputDirectory":"Never","CopyToPublishDirectory":"PreserveNewest","OriginalItemSpec":"C:\\Users\\user1\\Documents\\יהודית\\תכנות שנה ב\\webapi\\webapi-hw\\webapiProject\\wwwroot\\js\\site.js","FileLength":1050,"LastWriteTime":"2025-12-21T08:28:46+00:00"},{"Identity":"C:\\Users\\user1\\Documents\\יהודית\\תכנות שנה ב\\webapi\\webapi-hw\\webapiProject\\wwwroot\\css\\site.css","SourceId":"webapiProject","SourceType":"Discovered","ContentRoot":"C:\\Users\\user1\\Documents\\יהודית\\תכנות שנה ב\\webapi\\webapi-hw\\webapiProject\\wwwroot\\","BasePath":"/","RelativePath":"css/site#[.{fingerprint}]?.css","AssetKind":"All","AssetMode":"All","AssetRole":"Primary","AssetMergeBehavior":"","AssetMergeSource":"","RelatedAsset":"","AssetTraitName":"","AssetTraitValue":"","Fingerprint":"zoxlk5se5i","Integrity":"06WPOIW5/mIO+16lWWyaJd8OL4taYJX8l7d24pTFPC4=","CopyToOutputDirectory":"Never","CopyToPublishDirectory":"PreserveNewest","OriginalItemSpec":"wwwroot\\css\\site.css","FileLength":332,"LastWriteTime":"2025-12-03T15:00:46+00:00"},{"Identity":"C:\\Users\\user1\\Documents\\יהודית\\תכנות שנה ב\\webapi\\webapi-hw\\webapiProject\\wwwroot\\index.html","SourceId":"webapiProject","SourceType":"Discovered","ContentRoot":"C:\\Users\\user1\\Documents\\יהודית\\תכנות שנה ב\\webapi\\webapi-hw\\webapiProject\\wwwroot\\","BasePath":"/","RelativePath":"index#[.{fingerprint}]?.html","AssetKind":"All","AssetMode":"All","AssetRole":"Primary","AssetMergeBehavior":"","AssetMergeSource":"","RelatedAsset":"","AssetTraitName":"","AssetTraitValue":"","Fingerprint":"omcw2knpys","Integrity":"EDbgpii98E32AjmrGQGrufqj7dvlWkfSPrRuwYFUQfo=","CopyToOutputDirectory":"Never","CopyToPublishDirectory":"PreserveNewest","OriginalItemSpec":"wwwroot\\index.html","FileLength":1422,"LastWriteTime":"2025-12-21T08:20:29+00:00"},{"Identity":"C:\\Users\\user1\\Documents\\יהודית\\תכנות שנה ב\\webapi\\webapi-hw\\webapiProject\\wwwroot\\js\\site.js","SourceId":"webapiProject","SourceType":"Discovered","ContentRoot":"C:\\Users\\user1\\Documents\\יהודית\\תכנות שנה ב\\webapi\\webapi-hw\\webapiProject\\wwwroot\\","BasePath":"/","RelativePath":"js/site#[.{fingerprint}]?.js","AssetKind":"All","AssetMode":"All","AssetRole":"Primary","AssetMergeBehavior":"","AssetMergeSource":"","RelatedAsset":"","AssetTraitName":"","AssetTraitValue":"","Fingerprint":"tve4dv9lp8","Integrity":"Wf11hnwCW41Bk3yhoBOLSDXa+aubDNqL16Cl0p6W4EE=","CopyToOutputDirectory":"Never","CopyToPublishDirectory":"PreserveNewest","OriginalItemSpec":"wwwroot\\js\\site.js","FileLength":3757,"LastWriteTime":"2025-12-21T08:28:43+00:00"},{"Identity":"C:\\Users\\user1\\Documents\\יהודית\\תכנות שנה ב\\webapi\\webapi-hw\\webapiProject\\wwwroot\\js\\users.js","SourceId":"webapiProject","SourceType":"Discovered","ContentRoot":"C:\\Users\\user1\\Documents\\יהודית\\תכנות שנה ב\\webapi\\webapi-hw\\webapiProject\\wwwroot\\","BasePath":"/","RelativePath":"js/users#[.{fingerprint}]?.js","AssetKind":"All","AssetMode":"All","AssetRole":"Primary","AssetMergeBehavior":"","AssetMergeSource":"","RelatedAsset":"","AssetTraitName":"","AssetTraitValue":"","Fingerprint":"i4qng43zny","Integrity":"/ourjb0Ba0nSsUH8Yfnwo9Awm6RRRoUYeI7Tb96Dle0=","CopyToOutputDirectory":"Never","CopyToPublishDirectory":"PreserveNewest","OriginalItemSpec":"wwwroot\\js\\users.js","FileLength":3926,"LastWriteTime":"2025-12-08T20:59:02+00:00"},{"Identity":"C:\\Users\\user1\\Documents\\יהודית\\תכנות שנה ב\\webapi\\webapi-hw\\webapiProject\\wwwroot\\users.html","SourceId":"webapiProject","SourceType":"Discovered","ContentRoot":"C:\\Users\\user1\\Documents\\יהודית\\תכנות שנה ב\\webapi\\webapi-hw\\webapiProject\\wwwroot\\","BasePath":"/","RelativePath":"users#[.{fingerprint}]?.html","AssetKind":"All","AssetMode":"All","AssetRole":"Primary","AssetMergeBehavior":"","AssetMergeSource":"","RelatedAsset":"","AssetTraitName":"","AssetTraitValue":"","Fingerprint":"s8u6mlrlr0","Integrity":"ZOdqpOUnMn7CB9pZKfrFQz/82+wmnPlXkoAU4OGl4SI=","CopyToOutputDirectory":"Never","CopyToPublishDirectory":"PreserveNewest","OriginalItemSpec":"wwwroot\\users.html","FileLength":1338,"LastWriteTime":"2025-12-08T20:53:46+00:00"}],"Endpoints":[{"Route":"css/site.css","AssetFile":"C:\\Users\\user1\\Documents\\יהודית\\תכנות שנה ב\\webapi\\webapi-hw\\webapiProject\\obj\\Debug\\net9.0\\compressed\\paw2dho8yu-{0}-zoxlk5se5i-zoxlk5se5i.gz","Selectors":[{"Name":"Content-Encoding","Value":"gzip","Quality":"0.004651162791"}],"ResponseHeaders":[{"Name":"Cache-Control","Value":"no-cache"},{"Name":"Content-Encoding","Value":"gzip"},{"Name":"Content-Length","Value":"214"},{"Name":"Content-Type","Value":"text/css"},{"Name":"ETag","Value":"\"MrkGjfJbtiTQKCqzljej72Njbw6vWKiTb/Xs3LUMWco=\""},{"Name":"ETag","Value":"W/\"06WPOIW5/mIO+16lWWyaJd8OL4taYJX8l7d24pTFPC4=\""},{"Name":"Last-Modified","Value":"Wed, 03 Dec 2025 15:09:04 GMT"},{"Name":"Vary","Value":"Accept-Encoding"}],"EndpointProperties":[{"Name":"integrity","Value":"sha256-06WPOIW5/mIO+16lWWyaJd8OL4taYJX8l7d24pTFPC4="}]},{"Route":"css/site.css","AssetFile":"C:\\Users\\user1\\Documents\\יהודית\\תכנות שנה ב\\webapi\\webapi-hw\\webapiProject\\wwwroot\\css\\site.css","Selectors":[],"ResponseHeaders":[{"Name":"Cache-Control","Value":"no-cache"},{"Name":"Content-Length","Value":"332"},{"Name":"Content-Type","Value":"text/css"},{"Name":"ETag","Value":"\"06WPOIW5/mIO+16lWWyaJd8OL4taYJX8l7d24pTFPC4=\""},{"Name":"Last-Modified","Value":"Wed, 03 Dec 2025 15:00:46 GMT"},{"Name":"Vary","Value":"Accept-Encoding"}],"EndpointProperties":[{"Name":"integrity","Value":"sha256-06WPOIW5/mIO+16lWWyaJd8OL4taYJX8l7d24pTFPC4="}]},{"Route":"css/site.css.gz","AssetFile":"C:\\Users\\user1\\Documents\\יהודית\\תכנות שנה ב\\webapi\\webapi-hw\\webapiProject\\obj\\Debug\\net9.0\\compressed\\paw2dho8yu-{0}-zoxlk5se5i-zoxlk5se5i.gz","Selectors":[],"ResponseHeaders":[{"Name":"Cache-Control","Value":"no-cache"},{"Name":"Content-Encoding","Value":"gzip"},{"Name":"Content-Length","Value":"214"},{"Name":"Content-Type","Value":"text/css"},{"Name":"ETag","Value":"\"MrkGjfJbtiTQKCqzljej72Njbw6vWKiTb/Xs3LUMWco=\""},{"Name":"Last-Modified","Value":"Wed, 03 Dec 2025 15:09:04 GMT"},{"Name":"Vary","Value":"Accept-Encoding"}],"EndpointProperties":[{"Name":"integrity","Value":"sha256-MrkGjfJbtiTQKCqzljej72Njbw6vWKiTb/Xs3LUMWco="}]},{"Route":"css/site.zoxlk5se5i.css","AssetFile":"C:\\Users\\user1\\Documents\\יהודית\\תכנות שנה ב\\webapi\\webapi-hw\\webapiProject\\obj\\Debug\\net9.0\\compressed\\paw2dho8yu-{0}-zoxlk5se5i-zoxlk5se5i.gz","Selectors":[{"Name":"Content-Encoding","Value":"gzip","Quality":"0.004651162791"}],"ResponseHeaders":[{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Encoding","Value":"gzip"},{"Name":"Content-Length","Value":"214"},{"Name":"Content-Type","Value":"text/css"},{"Name":"ETag","Value":"\"MrkGjfJbtiTQKCqzljej72Njbw6vWKiTb/Xs3LUMWco=\""},{"Name":"ETag","Value":"W/\"06WPOIW5/mIO+16lWWyaJd8OL4taYJX8l7d24pTFPC4=\""},{"Name":"Last-Modified","Value":"Wed, 03 Dec 2025 15:09:04 GMT"},{"Name":"Vary","Value":"Accept-Encoding"}],"EndpointProperties":[{"Name":"fingerprint","Value":"zoxlk5se5i"},{"Name":"integrity","Value":"sha256-06WPOIW5/mIO+16lWWyaJd8OL4taYJX8l7d24pTFPC4="},{"Name":"label","Value":"css/site.css"}]},{"Route":"css/site.zoxlk5se5i.css","AssetFile":"C:\\Users\\user1\\Documents\\יהודית\\תכנות שנה ב\\webapi\\webapi-hw\\webapiProject\\wwwroot\\css\\site.css","Selectors":[],"ResponseHeaders":[{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"332"},{"Name":"Content-Type","Value":"text/css"},{"Name":"ETag","Value":"\"06WPOIW5/mIO+16lWWyaJd8OL4taYJX8l7d24pTFPC4=\""},{"Name":"Last-Modified","Value":"Wed, 03 Dec 2025 15:00:46 GMT"},{"Name":"Vary","Value":"Accept-Encoding"}],"EndpointProperties":[{"Name":"fingerprint","Value":"zoxlk5se5i"},{"Name":"integrity","Value":"sha256-06WPOIW5/mIO+16lWWyaJd8OL4taYJX8l7d24pTFPC4="},{"Name":"label","Value":"css/site.css"}]},{"Route":"css/site.zoxlk5se5i.css.gz","AssetFile":"C:\\Users\\user1\\Documents\\יהודית\\תכנות שנה ב\\webapi\\webapi-hw\\webapiProject\\obj\\Debug\\net9.0\\compressed\\paw2dho8yu-{0}-zoxlk5se5i-zoxlk5se5i.gz","Selectors":[],"ResponseHeaders":[{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Encoding","Value":"gzip"},{"Name":"Content-Length","Value":"214"},{"Name":"Content-Type","Value":"text/css"},{"Name":"ETag","Value":"\"MrkGjfJbtiTQKCqzljej72Njbw6vWKiTb/Xs3LUMWco=\""},{"Name":"Last-Modified","Value":"Wed, 03 Dec 2025 15:09:04 GMT"},{"Name":"Vary","Value":"Accept-Encoding"}],"EndpointProperties":[{"Name":"fingerprint","Value":"zoxlk5se5i"},{"Name":"integrity","Value":"sha256-MrkGjfJbtiTQKCqzljej72Njbw6vWKiTb/Xs3LUMWco="},{"Name":"label","Value":"css/site.css.gz"}]},{"Route":"index.html","AssetFile":"C:\\Users\\user1\\Documents\\יהודית\\תכנות שנה ב\\webapi\\webapi-hw\\webapiProject\\obj\\Debug\\net9.0\\compressed\\6ki73bohb6-{0}-omcw2knpys-omcw2knpys.gz","Selectors":[{"Name":"Content-Encoding","Value":"gzip","Quality":"0.001703577513"}],"ResponseHeaders":[{"Name":"Cache-Control","Value":"no-cache"},{"Name":"Content-Encoding","Value":"gzip"},{"Name":"Content-Length","Value":"586"},{"Name":"Content-Type","Value":"text/html"},{"Name":"ETag","Value":"\"a0KyBr5e130rIh7H3p/nYG2LVQwtX1niDMLYBxdjyJI=\""},{"Name":"ETag","Value":"W/\"EDbgpii98E32AjmrGQGrufqj7dvlWkfSPrRuwYFUQfo=\""},{"Name":"Last-Modified","Value":"Sun, 21 Dec 2025 08:22:43 GMT"},{"Name":"Vary","Value":"Accept-Encoding"}],"EndpointProperties":[{"Name":"integrity","Value":"sha256-EDbgpii98E32AjmrGQGrufqj7dvlWkfSPrRuwYFUQfo="}]},{"Route":"index.html","AssetFile":"C:\\Users\\user1\\Documents\\יהודית\\תכנות שנה ב\\webapi\\webapi-hw\\webapiProject\\wwwroot\\index.html","Selectors":[],"ResponseHeaders":[{"Name":"Cache-Control","Value":"no-cache"},{"Name":"Content-Length","Value":"1422"},{"Name":"Content-Type","Value":"text/html"},{"Name":"ETag","Value":"\"EDbgpii98E32AjmrGQGrufqj7dvlWkfSPrRuwYFUQfo=\""},{"Name":"Last-Modified","Value":"Sun, 21 Dec 2025 08:20:29 GMT"},{"Name":"Vary","Value":"Accept-Encoding"}],"EndpointProperties":[{"Name":"integrity","Value":"sha256-EDbgpii98E32AjmrGQGrufqj7dvlWkfSPrRuwYFUQfo="}]},{"Route":"index.html.gz","AssetFile":"C:\\Users\\user1\\Documents\\יהודית\\תכנות שנה ב\\webapi\\webapi-hw\\webapiProject\\obj\\Debug\\net9.0\\compressed\\6ki73bohb6-{0}-omcw2knpys-omcw2knpys.gz","Selectors":[],"ResponseHeaders":[{"Name":"Cache-Control","Value":"no-cache"},{"Name":"Content-Encoding","Value":"gzip"},{"Name":"Content-Length","Value":"586"},{"Name":"Content-Type","Value":"text/html"},{"Name":"ETag","Value":"\"a0KyBr5e130rIh7H3p/nYG2LVQwtX1niDMLYBxdjyJI=\""},{"Name":"Last-Modified","Value":"Sun, 21 Dec 2025 08:22:43 GMT"},{"Name":"Vary","Value":"Accept-Encoding"}],"EndpointProperties":[{"Name":"integrity","Value":"sha256-a0KyBr5e130rIh7H3p/nYG2LVQwtX1niDMLYBxdjyJI="}]},{"Route":"index.omcw2knpys.html","AssetFile":"C:\\Users\\user1\\Documents\\יהודית\\תכנות שנה ב\\webapi\\webapi-hw\\webapiProject\\obj\\Debug\\net9.0\\compressed\\6ki73bohb6-{0}-omcw2knpys-omcw2knpys.gz","Selectors":[{"Name":"Content-Encoding","Value":"gzip","Quality":"0.001703577513"}],"ResponseHeaders":[{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Encoding","Value":"gzip"},{"Name":"Content-Length","Value":"586"},{"Name":"Content-Type","Value":"text/html"},{"Name":"ETag","Value":"\"a0KyBr5e130rIh7H3p/nYG2LVQwtX1niDMLYBxdjyJI=\""},{"Name":"ETag","Value":"W/\"EDbgpii98E32AjmrGQGrufqj7dvlWkfSPrRuwYFUQfo=\""},{"Name":"Last-Modified","Value":"Sun, 21 Dec 2025 08:22:43 GMT"},{"Name":"Vary","Value":"Accept-Encoding"}],"EndpointProperties":[{"Name":"fingerprint","Value":"omcw2knpys"},{"Name":"integrity","Value":"sha256-EDbgpii98E32AjmrGQGrufqj7dvlWkfSPrRuwYFUQfo="},{"Name":"label","Value":"index.html"}]},{"Route":"index.omcw2knpys.html","AssetFile":"C:\\Users\\user1\\Documents\\יהודית\\תכנות שנה ב\\webapi\\webapi-hw\\webapiProject\\wwwroot\\index.html","Selectors":[],"ResponseHeaders":[{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"1422"},{"Name":"Content-Type","Value":"text/html"},{"Name":"ETag","Value":"\"EDbgpii98E32AjmrGQGrufqj7dvlWkfSPrRuwYFUQfo=\""},{"Name":"Last-Modified","Value":"Sun, 21 Dec 2025 08:20:29 GMT"},{"Name":"Vary","Value":"Accept-Encoding"}],"EndpointProperties":[{"Name":"fingerprint","Value":"omcw2knpys"},{"Name":"integrity","Value":"sha256-EDbgpii98E32AjmrGQGrufqj7dvlWkfSPrRuwYFUQfo="},{"Name":"label","Value":"index.html"}]},{"Route":"index.omcw2knpys.html.gz","AssetFile":"C:\\Users\\user1\\Documents\\יהודית\\תכנות שנה ב\\webapi\\webapi-hw\\webapiProject\\obj\\Debug\\net9.0\\compressed\\6ki73bohb6-{0}-omcw2knpys-omcw2knpys.gz","Selectors":[],"ResponseHeaders":[{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Encoding","Value":"gzip"},{"Name":"Content-Length","Value":"586"},{"Name":"Content-Type","Value":"text/html"},{"Name":"ETag","Value":"\"a0KyBr5e130rIh7H3p/nYG2LVQwtX1niDMLYBxdjyJI=\""},{"Name":"Last-Modified","Value":"Sun, 21 Dec 2025 08:22:43 GMT"},{"Name":"Vary","Value":"Accept-Encoding"}],"EndpointProperties":[{"Name":"fingerprint","Value":"omcw2knpys"},{"Name":"integrity","Value":"sha256-a0KyBr5e130rIh7H3p/nYG2LVQwtX1niDMLYBxdjyJI="},{"Name":"label","Value":"index.html.gz"}]},{"Route":"js/site.js","AssetFile":"C:\\Users\\user1\\Documents\\יהודית\\תכנות שנה ב\\webapi\\webapi-hw\\webapiProject\\obj\\Debug\\net9.0\\compressed\\v1s614186v-{0}-tve4dv9lp8-tve4dv9lp8.gz","Selectors":[{"Name":"Content-Encoding","Value":"gzip","Quality":"0.000951474786"}],"ResponseHeaders":[{"Name":"Cache-Control","Value":"no-cache"},{"Name":"Content-Encoding","Value":"gzip"},{"Name":"Content-Length","Value":"1050"},{"Name":"Content-Type","Value":"text/javascript"},{"Name":"ETag","Value":"\"JK4N2BM02g/5DOxYndeBnYxsh4nN5X/aa+Tdk3Vd/IM=\""},{"Name":"ETag","Value":"W/\"Wf11hnwCW41Bk3yhoBOLSDXa+aubDNqL16Cl0p6W4EE=\""},{"Name":"Last-Modified","Value":"Sun, 21 Dec 2025 08:28:46 GMT"},{"Name":"Vary","Value":"Accept-Encoding"}],"EndpointProperties":[{"Name":"integrity","Value":"sha256-Wf11hnwCW41Bk3yhoBOLSDXa+aubDNqL16Cl0p6W4EE="}]},{"Route":"js/site.js","AssetFile":"C:\\Users\\user1\\Documents\\יהודית\\תכנות שנה ב\\webapi\\webapi-hw\\webapiProject\\wwwroot\\js\\site.js","Selectors":[],"ResponseHeaders":[{"Name":"Cache-Control","Value":"no-cache"},{"Name":"Content-Length","Value":"3757"},{"Name":"Content-Type","Value":"text/javascript"},{"Name":"ETag","Value":"\"Wf11hnwCW41Bk3yhoBOLSDXa+aubDNqL16Cl0p6W4EE=\""},{"Name":"Last-Modified","Value":"Sun, 21 Dec 2025 08:28:43 GMT"},{"Name":"Vary","Value":"Accept-Encoding"}],"EndpointProperties":[{"Name":"integrity","Value":"sha256-Wf11hnwCW41Bk3yhoBOLSDXa+aubDNqL16Cl0p6W4EE="}]},{"Route":"js/site.js.gz","AssetFile":"C:\\Users\\user1\\Documents\\יהודית\\תכנות שנה ב\\webapi\\webapi-hw\\webapiProject\\obj\\Debug\\net9.0\\compressed\\v1s614186v-{0}-tve4dv9lp8-tve4dv9lp8.gz","Selectors":[],"ResponseHeaders":[{"Name":"Cache-Control","Value":"no-cache"},{"Name":"Content-Encoding","Value":"gzip"},{"Name":"Content-Length","Value":"1050"},{"Name":"Content-Type","Value":"text/javascript"},{"Name":"ETag","Value":"\"JK4N2BM02g/5DOxYndeBnYxsh4nN5X/aa+Tdk3Vd/IM=\""},{"Name":"Last-Modified","Value":"Sun, 21 Dec 2025 08:28:46 GMT"},{"Name":"Vary","Value":"Accept-Encoding"}],"EndpointProperties":[{"Name":"integrity","Value":"sha256-JK4N2BM02g/5DOxYndeBnYxsh4nN5X/aa+Tdk3Vd/IM="}]},{"Route":"js/site.tve4dv9lp8.js","AssetFile":"C:\\Users\\user1\\Documents\\יהודית\\תכנות שנה ב\\webapi\\webapi-hw\\webapiProject\\obj\\Debug\\net9.0\\compressed\\v1s614186v-{0}-tve4dv9lp8-tve4dv9lp8.gz","Selectors":[{"Name":"Content-Encoding","Value":"gzip","Quality":"0.000951474786"}],"ResponseHeaders":[{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Encoding","Value":"gzip"},{"Name":"Content-Length","Value":"1050"},{"Name":"Content-Type","Value":"text/javascript"},{"Name":"ETag","Value":"\"JK4N2BM02g/5DOxYndeBnYxsh4nN5X/aa+Tdk3Vd/IM=\""},{"Name":"ETag","Value":"W/\"Wf11hnwCW41Bk3yhoBOLSDXa+aubDNqL16Cl0p6W4EE=\""},{"Name":"Last-Modified","Value":"Sun, 21 Dec 2025 08:28:46 GMT"},{"Name":"Vary","Value":"Accept-Encoding"}],"EndpointProperties":[{"Name":"fingerprint","Value":"tve4dv9lp8"},{"Name":"integrity","Value":"sha256-Wf11hnwCW41Bk3yhoBOLSDXa+aubDNqL16Cl0p6W4EE="},{"Name":"label","Value":"js/site.js"}]},{"Route":"js/site.tve4dv9lp8.js","AssetFile":"C:\\Users\\user1\\Documents\\יהודית\\תכנות שנה ב\\webapi\\webapi-hw\\webapiProject\\wwwroot\\js\\site.js","Selectors":[],"ResponseHeaders":[{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"3757"},{"Name":"Content-Type","Value":"text/javascript"},{"Name":"ETag","Value":"\"Wf11hnwCW41Bk3yhoBOLSDXa+aubDNqL16Cl0p6W4EE=\""},{"Name":"Last-Modified","Value":"Sun, 21 Dec 2025 08:28:43 GMT"},{"Name":"Vary","Value":"Accept-Encoding"}],"EndpointProperties":[{"Name":"fingerprint","Value":"tve4dv9lp8"},{"Name":"integrity","Value":"sha256-Wf11hnwCW41Bk3yhoBOLSDXa+aubDNqL16Cl0p6W4EE="},{"Name":"label","Value":"js/site.js"}]},{"Route":"js/site.tve4dv9lp8.js.gz","AssetFile":"C:\\Users\\user1\\Documents\\יהודית\\תכנות שנה ב\\webapi\\webapi-hw\\webapiProject\\obj\\Debug\\net9.0\\compressed\\v1s614186v-{0}-tve4dv9lp8-tve4dv9lp8.gz","Selectors":[],"ResponseHeaders":[{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Encoding","Value":"gzip"},{"Name":"Content-Length","Value":"1050"},{"Name":"Content-Type","Value":"text/javascript"},{"Name":"ETag","Value":"\"JK4N2BM02g/5DOxYndeBnYxsh4nN5X/aa+Tdk3Vd/IM=\""},{"Name":"Last-Modified","Value":"Sun, 21 Dec 2025 08:28:46 GMT"},{"Name":"Vary","Value":"Accept-Encoding"}],"EndpointProperties":[{"Name":"fingerprint","Value":"tve4dv9lp8"},{"Name":"integrity","Value":"sha256-JK4N2BM02g/5DOxYndeBnYxsh4nN5X/aa+Tdk3Vd/IM="},{"Name":"label","Value":"js/site.js.gz"}]},{"Route":"js/users.i4qng43zny.js","AssetFile":"C:\\Users\\user1\\Documents\\יהודית\\תכנות שנה ב\\webapi\\webapi-hw\\webapiProject\\obj\\Debug\\net9.0\\compressed\\l18k766xbk-{0}-i4qng43zny-i4qng43zny.gz","Selectors":[{"Name":"Content-Encoding","Value":"gzip","Quality":"0.000923361034"}],"ResponseHeaders":[{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Encoding","Value":"gzip"},{"Name":"Content-Length","Value":"1082"},{"Name":"Content-Type","Value":"text/javascript"},{"Name":"ETag","Value":"\"jgyA3t+1s1Bnji2DDhA1KjHWZdKfs+mZXxr/X7zzbL4=\""},{"Name":"ETag","Value":"W/\"/ourjb0Ba0nSsUH8Yfnwo9Awm6RRRoUYeI7Tb96Dle0=\""},{"Name":"Last-Modified","Value":"Sun, 21 Dec 2025 07:48:54 GMT"},{"Name":"Vary","Value":"Accept-Encoding"}],"EndpointProperties":[{"Name":"fingerprint","Value":"i4qng43zny"},{"Name":"integrity","Value":"sha256-/ourjb0Ba0nSsUH8Yfnwo9Awm6RRRoUYeI7Tb96Dle0="},{"Name":"label","Value":"js/users.js"}]},{"Route":"js/users.i4qng43zny.js","AssetFile":"C:\\Users\\user1\\Documents\\יהודית\\תכנות שנה ב\\webapi\\webapi-hw\\webapiProject\\wwwroot\\js\\users.js","Selectors":[],"ResponseHeaders":[{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"3926"},{"Name":"Content-Type","Value":"text/javascript"},{"Name":"ETag","Value":"\"/ourjb0Ba0nSsUH8Yfnwo9Awm6RRRoUYeI7Tb96Dle0=\""},{"Name":"Last-Modified","Value":"Mon, 08 Dec 2025 20:59:02 GMT"},{"Name":"Vary","Value":"Accept-Encoding"}],"EndpointProperties":[{"Name":"fingerprint","Value":"i4qng43zny"},{"Name":"integrity","Value":"sha256-/ourjb0Ba0nSsUH8Yfnwo9Awm6RRRoUYeI7Tb96Dle0="},{"Name":"label","Value":"js/users.js"}]},{"Route":"js/users.i4qng43zny.js.gz","AssetFile":"C:\\Users\\user1\\Documents\\יהודית\\תכנות שנה ב\\webapi\\webapi-hw\\webapiProject\\obj\\Debug\\net9.0\\compressed\\l18k766xbk-{0}-i4qng43zny-i4qng43zny.gz","Selectors":[],"ResponseHeaders":[{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Encoding","Value":"gzip"},{"Name":"Content-Length","Value":"1082"},{"Name":"Content-Type","Value":"text/javascript"},{"Name":"ETag","Value":"\"jgyA3t+1s1Bnji2DDhA1KjHWZdKfs+mZXxr/X7zzbL4=\""},{"Name":"Last-Modified","Value":"Sun, 21 Dec 2025 07:48:54 GMT"},{"Name":"Vary","Value":"Accept-Encoding"}],"EndpointProperties":[{"Name":"fingerprint","Value":"i4qng43zny"},{"Name":"integrity","Value":"sha256-jgyA3t+1s1Bnji2DDhA1KjHWZdKfs+mZXxr/X7zzbL4="},{"Name":"label","Value":"js/users.js.gz"}]},{"Route":"js/users.js","AssetFile":"C:\\Users\\user1\\Documents\\יהודית\\תכנות שנה ב\\webapi\\webapi-hw\\webapiProject\\obj\\Debug\\net9.0\\compressed\\l18k766xbk-{0}-i4qng43zny-i4qng43zny.gz","Selectors":[{"Name":"Content-Encoding","Value":"gzip","Quality":"0.000923361034"}],"ResponseHeaders":[{"Name":"Cache-Control","Value":"no-cache"},{"Name":"Content-Encoding","Value":"gzip"},{"Name":"Content-Length","Value":"1082"},{"Name":"Content-Type","Value":"text/javascript"},{"Name":"ETag","Value":"\"jgyA3t+1s1Bnji2DDhA1KjHWZdKfs+mZXxr/X7zzbL4=\""},{"Name":"ETag","Value":"W/\"/ourjb0Ba0nSsUH8Yfnwo9Awm6RRRoUYeI7Tb96Dle0=\""},{"Name":"Last-Modified","Value":"Sun, 21 Dec 2025 07:48:54 GMT"},{"Name":"Vary","Value":"Accept-Encoding"}],"EndpointProperties":[{"Name":"integrity","Value":"sha256-/ourjb0Ba0nSsUH8Yfnwo9Awm6RRRoUYeI7Tb96Dle0="}]},{"Route":"js/users.js","AssetFile":"C:\\Users\\user1\\Documents\\יהודית\\תכנות שנה ב\\webapi\\webapi-hw\\webapiProject\\wwwroot\\js\\users.js","Selectors":[],"ResponseHeaders":[{"Name":"Cache-Control","Value":"no-cache"},{"Name":"Content-Length","Value":"3926"},{"Name":"Content-Type","Value":"text/javascript"},{"Name":"ETag","Value":"\"/ourjb0Ba0nSsUH8Yfnwo9Awm6RRRoUYeI7Tb96Dle0=\""},{"Name":"Last-Modified","Value":"Mon, 08 Dec 2025 20:59:02 GMT"},{"Name":"Vary","Value":"Accept-Encoding"}],"EndpointProperties":[{"Name":"integrity","Value":"sha256-/ourjb0Ba0nSsUH8Yfnwo9Awm6RRRoUYeI7Tb96Dle0="}]},{"Route":"js/users.js.gz","AssetFile":"C:\\Users\\user1\\Documents\\יהודית\\תכנות שנה ב\\webapi\\webapi-hw\\webapiProject\\obj\\Debug\\net9.0\\compressed\\l18k766xbk-{0}-i4qng43zny-i4qng43zny.gz","Selectors":[],"ResponseHeaders":[{"Name":"Cache-Control","Value":"no-cache"},{"Name":"Content-Encoding","Value":"gzip"},{"Name":"Content-Length","Value":"1082"},{"Name":"Content-Type","Value":"text/javascript"},{"Name":"ETag","Value":"\"jgyA3t+1s1Bnji2DDhA1KjHWZdKfs+mZXxr/X7zzbL4=\""},{"Name":"Last-Modified","Value":"Sun, 21 Dec 2025 07:48:54 GMT"},{"Name":"Vary","Value":"Accept-Encoding"}],"EndpointProperties":[{"Name":"integrity","Value":"sha256-jgyA3t+1s1Bnji2DDhA1KjHWZdKfs+mZXxr/X7zzbL4="}]},{"Route":"users.html","AssetFile":"C:\\Users\\user1\\Documents\\יהודית\\תכנות שנה ב\\webapi\\webapi-hw\\webapiProject\\obj\\Debug\\net9.0\\compressed\\5t00sl41dj-{0}-s8u6mlrlr0-s8u6mlrlr0.gz","Selectors":[{"Name":"Content-Encoding","Value":"gzip","Quality":"0.001814882033"}],"ResponseHeaders":[{"Name":"Cache-Control","Value":"no-cache"},{"Name":"Content-Encoding","Value":"gzip"},{"Name":"Content-Length","Value":"550"},{"Name":"Content-Type","Value":"text/html"},{"Name":"ETag","Value":"\"H8t6wMfBG/MVdoxA202ife6hDmguqMnNm+wtHDC69wY=\""},{"Name":"ETag","Value":"W/\"ZOdqpOUnMn7CB9pZKfrFQz/82+wmnPlXkoAU4OGl4SI=\""},{"Name":"Last-Modified","Value":"Mon, 08 Dec 2025 20:53:56 GMT"},{"Name":"Vary","Value":"Accept-Encoding"}],"EndpointProperties":[{"Name":"integrity","Value":"sha256-ZOdqpOUnMn7CB9pZKfrFQz/82+wmnPlXkoAU4OGl4SI="}]},{"Route":"users.html","AssetFile":"C:\\Users\\user1\\Documents\\יהודית\\תכנות שנה ב\\webapi\\webapi-hw\\webapiProject\\wwwroot\\users.html","Selectors":[],"ResponseHeaders":[{"Name":"Cache-Control","Value":"no-cache"},{"Name":"Content-Length","Value":"1338"},{"Name":"Content-Type","Value":"text/html"},{"Name":"ETag","Value":"\"ZOdqpOUnMn7CB9pZKfrFQz/82+wmnPlXkoAU4OGl4SI=\""},{"Name":"Last-Modified","Value":"Mon, 08 Dec 2025 20:53:46 GMT"},{"Name":"Vary","Value":"Accept-Encoding"}],"EndpointProperties":[{"Name":"integrity","Value":"sha256-ZOdqpOUnMn7CB9pZKfrFQz/82+wmnPlXkoAU4OGl4SI="}]},{"Route":"users.html.gz","AssetFile":"C:\\Users\\user1\\Documents\\יהודית\\תכנות שנה ב\\webapi\\webapi-hw\\webapiProject\\obj\\Debug\\net9.0\\compressed\\5t00sl41dj-{0}-s8u6mlrlr0-s8u6mlrlr0.gz","Selectors":[],"ResponseHeaders":[{"Name":"Cache-Control","Value":"no-cache"},{"Name":"Content-Encoding","Value":"gzip"},{"Name":"Content-Length","Value":"550"},{"Name":"Content-Type","Value":"text/html"},{"Name":"ETag","Value":"\"H8t6wMfBG/MVdoxA202ife6hDmguqMnNm+wtHDC69wY=\""},{"Name":"Last-Modified","Value":"Mon, 08 Dec 2025 20:53:56 GMT"},{"Name":"Vary","Value":"Accept-Encoding"}],"EndpointProperties":[{"Name":"integrity","Value":"sha256-H8t6wMfBG/MVdoxA202ife6hDmguqMnNm+wtHDC69wY="}]},{"Route":"users.s8u6mlrlr0.html","AssetFile":"C:\\Users\\user1\\Documents\\יהודית\\תכנות שנה ב\\webapi\\webapi-hw\\webapiProject\\obj\\Debug\\net9.0\\compressed\\5t00sl41dj-{0}-s8u6mlrlr0-s8u6mlrlr0.gz","Selectors":[{"Name":"Content-Encoding","Value":"gzip","Quality":"0.001814882033"}],"ResponseHeaders":[{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Encoding","Value":"gzip"},{"Name":"Content-Length","Value":"550"},{"Name":"Content-Type","Value":"text/html"},{"Name":"ETag","Value":"\"H8t6wMfBG/MVdoxA202ife6hDmguqMnNm+wtHDC69wY=\""},{"Name":"ETag","Value":"W/\"ZOdqpOUnMn7CB9pZKfrFQz/82+wmnPlXkoAU4OGl4SI=\""},{"Name":"Last-Modified","Value":"Mon, 08 Dec 2025 20:53:56 GMT"},{"Name":"Vary","Value":"Accept-Encoding"}],"EndpointProperties":[{"Name":"fingerprint","Value":"s8u6mlrlr0"},{"Name":"integrity","Value":"sha256-ZOdqpOUnMn7CB9pZKfrFQz/82+wmnPlXkoAU4OGl4SI="},{"Name":"label","Value":"users.html"}]},{"Route":"users.s8u6mlrlr0.html","AssetFile":"C:\\Users\\user1\\Documents\\יהודית\\תכנות שנה ב\\webapi\\webapi-hw\\webapiProject\\wwwroot\\users.html","Selectors":[],"ResponseHeaders":[{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"1338"},{"Name":"Content-Type","Value":"text/html"},{"Name":"ETag","Value":"\"ZOdqpOUnMn7CB9pZKfrFQz/82+wmnPlXkoAU4OGl4SI=\""},{"Name":"Last-Modified","Value":"Mon, 08 Dec 2025 20:53:46 GMT"},{"Name":"Vary","Value":"Accept-Encoding"}],"EndpointProperties":[{"Name":"fingerprint","Value":"s8u6mlrlr0"},{"Name":"integrity","Value":"sha256-ZOdqpOUnMn7CB9pZKfrFQz/82+wmnPlXkoAU4OGl4SI="},{"Name":"label","Value":"users.html"}]},{"Route":"users.s8u6mlrlr0.html.gz","AssetFile":"C:\\Users\\user1\\Documents\\יהודית\\תכנות שנה ב\\webapi\\webapi-hw\\webapiProject\\obj\\Debug\\net9.0\\compressed\\5t00sl41dj-{0}-s8u6mlrlr0-s8u6mlrlr0.gz","Selectors":[],"ResponseHeaders":[{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Encoding","Value":"gzip"},{"Name":"Content-Length","Value":"550"},{"Name":"Content-Type","Value":"text/html"},{"Name":"ETag","Value":"\"H8t6wMfBG/MVdoxA202ife6hDmguqMnNm+wtHDC69wY=\""},{"Name":"Last-Modified","Value":"Mon, 08 Dec 2025 20:53:56 GMT"},{"Name":"Vary","Value":"Accept-Encoding"}],"EndpointProperties":[{"Name":"fingerprint","Value":"s8u6mlrlr0"},{"Name":"integrity","Value":"sha256-H8t6wMfBG/MVdoxA202ife6hDmguqMnNm+wtHDC69wY="},{"Name":"label","Value":"users.html.gz"}]}]}
+>>>>>>> 7cc7558ab1a1d2daae4a6a53580dd2a8cf518677
